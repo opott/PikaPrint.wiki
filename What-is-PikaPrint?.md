@@ -1,0 +1,1 @@
+PikaPrint is a useful utility for Pokemon TCG collectors. It allows you to input a list of owned Pokemon cards in a set (e.g. all cards owned in Sword & Shield: Astral Radiance) and sort them into numerical order, fetch the name of the Pokemon associated with each card and store them into a text file for easy printing.
